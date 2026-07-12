@@ -1,0 +1,170 @@
+/* =====================================
+   TEMPLE NAVBAR
+===================================== */
+
+.navbar-custom {
+
+    background: linear-gradient(
+        90deg,
+        #1b8f3a,
+        #ff8c00,
+        #ffd700
+    );
+
+    border-bottom: 4px solid #0066cc;
+
+    padding: 12px 20px;
+
+    box-shadow:
+        0 4px 10px
+        rgba(0,0,0,0.20);
+}
+
+
+/* =====================================
+   BRAND
+===================================== */
+
+.navbar-brand {
+
+    color: #ffffff !important;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    text-shadow:
+        1px 1px 3px
+        rgba(0,0,0,0.5);
+
+    transition: 0.3s;
+}
+
+.navbar-brand:hover {
+
+    color: #000080 !important;
+
+    transform: scale(1.05);
+}
+
+
+/* =====================================
+   MENU
+===================================== */
+
+.navbar-nav .nav-link {
+
+    color: #ffffff !important;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    margin: 0 8px;
+
+    padding: 8px 15px;
+
+    border-radius: 20px;
+
+    transition: 0.3s;
+}
+
+
+.navbar-nav .nav-link:hover {
+
+    background: #ffffff;
+
+    color: #0066cc !important;
+
+    box-shadow:
+        0 2px 8px
+        rgba(0,0,0,0.2);
+}
+
+
+.navbar-nav .nav-link.active {
+
+    background: #0066cc;
+
+    color: #ffffff !important;
+}
+
+
+/* =====================================
+   USER
+===================================== */
+
+.navbar-user {
+
+    color: #ffffff;
+
+    font-weight: bold;
+
+    margin-right: 15px;
+
+    text-shadow:
+        1px 1px 2px
+        rgba(0,0,0,0.5);
+}
+
+
+/* =====================================
+   LOGOUT BUTTON
+===================================== */
+
+.logout-btn {
+
+    background: #0066cc;
+
+    color: white;
+
+    border: 2px solid white;
+
+    padding: 8px 18px;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.logout-btn:hover {
+
+    background: white;
+
+    color: #0066cc;
+
+    transform: scale(1.05);
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .navbar-custom {
+
+        padding: 10px;
+    }
+
+    .navbar-brand {
+
+        font-size: 22px;
+    }
+
+    .navbar-nav .nav-link {
+
+        margin: 5px 0;
+    }
+
+    .logout-btn {
+
+        width: 100%;
+    }
+}
