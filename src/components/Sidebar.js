@@ -91,6 +91,17 @@ function Sidebar() {
                 >
                     🛕 Temple List
                 </Nav.Link>
+                <Nav.Link
+                        as={Link}
+                        to="/admin/gallery"
+                       className={
+        location.pathname.includes("/gallery")
+            ? "bg-primary text-white"
+            : "text-white"
+    }
+                    >
+                    🖼️ Gallery Master
+                    </Nav.Link>
                  <Nav.Link
                     as={Link}
                     to="/"

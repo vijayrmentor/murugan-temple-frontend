@@ -37,6 +37,19 @@ import TempleList from "../pages/admin/temple/TempleList";
 import TempleView from "../pages/admin/temple/TempleView";
 import TempleDetails from "../pages/admin/temple/TempleDetails";
 
+// ======================================
+// GALLERY
+// ======================================
+
+import GalleryList from "../pages/admin/gallery/GalleryList";
+
+import GalleryForm from "../pages/admin/gallery/GalleryForm";
+
+import GalleryEdit from "../pages/admin/gallery/GalleryEdit";
+
+import GalleryView from "../pages/admin/gallery/GalleryView";
+
+
 function AdminRoutes() {
 
     return (
@@ -151,15 +164,40 @@ function AdminRoutes() {
 
 />
 
-<Route
-    path="temples"
-    element={<TempleDetails />}
-/>
+          <Route
+            path="temples"
+            element={<TempleDetails />}
+            />
+            
 
 
+            {/* ======================================
+                    GALLERY
+                ====================================== */}
 
-            </Route>
+                <Route
+                    path="gallery"
+                    element={<GalleryList />}
+                />
 
+                <Route
+                    path="gallery/add"
+                    element={<GalleryForm />}
+                />
+
+                <Route
+                    path="gallery/edit/:id"
+                    element={<GalleryEdit />}
+                />
+
+                <Route
+                    path="gallery/view/:id"
+                    element={<GalleryView />}
+                />
+
+
+                
+                </Route>
         </Routes>
     );
 }
